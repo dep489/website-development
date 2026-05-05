@@ -1,0 +1,92 @@
+.container{
+    background-color: rgb(224, 245, 223);
+    height: 100px;
+    width: 1300px;
+    box-shadow: rgb(13, 19, 19)10px 5px;
+    border-radius: 1300px;
+    font-style: oblique;
+
+}
+a{
+    font-size: 35px;
+    color: rgb(52, 41, 204);
+    margin-left: 60px;
+font-style: oblique;
+}
+h3{
+    color: rgb(51, 165, 241);
+font-style: oblique;
+}
+body{
+
+    background-color: rgb(200, 241, 236);
+}
+FOOTER{
+    padding-top: 300PX;
+    font-style: oblique;
+    padding-left: 500PX;
+}
+INPUT {
+    font-size: medium;
+    color: rgb(94, 94, 226);
+}
+p{
+    color: rgb(40, 37, 194);
+}
+textarea{
+    color: blue;
+    font-style: italic;
+    font-size: x-large;
+}
+button{
+    color: rgb(44, 8, 248);
+    font-size: large;
+    box-shadow: rgb(2, 247, 104);
+}
+video{
+margin: auto;
+}
+article{
+font-style: normal;
+
+    padding-left: 120px;
+    margin-left: 120PX;
+    
+
+}
+
+td{
+    color: rgb(17, 17, 17);
+  
+    font-size: 20PX;
+    
+}
+.data-table{
+    border-collapse: collapse;
+    width: 1000px;
+    height: 200px;
+}
+fieldset{
+    width: 300px;
+    height: 350px;
+    
+}
+img{
+    margin-left: 160PX;
+    padding-left: 160px;
+    background-color: rgb(43, 175, 228);
+    padding: 4px;
+    border-radius: 30px;
+
+}
+aside{
+    padding-left: 500px;
+    background-position: top;
+}
+th{
+background-color: aqua;
+color: blue;
+}
+form{
+    padding-left: 200px;
+}
